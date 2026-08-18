@@ -1,0 +1,14 @@
+{
+  "name": "ironlog",
+  "version": "1.0.0",
+  "description": "A private, offline-first workout log for a home gym. Vanilla JS PWA — no build step, no backend, no dependencies at runtime.",
+  "type": "module",
+  "scripts": {
+    "test": "node test/store.test.mjs && node test/ui-smoke.test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "^30.0.1"
+  }
+}
